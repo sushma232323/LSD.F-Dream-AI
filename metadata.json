@@ -1,0 +1,8 @@
+{
+  "name": "Lucid Dream AI",
+  "description": "An AI-powered application leveraging Gemini to generate videos, images, text, and engage in real-time conversations. Explore creative possibilities with features like video and image generation, text-to-speech, live chat, and grounded search.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
